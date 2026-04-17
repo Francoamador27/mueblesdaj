@@ -1,0 +1,30 @@
+{
+    "name": "mercadopago-proyectoswebsite/bagisto-mercadopago",
+    "description": "MercadoPago Checkout Pro payment method for Bagisto v2.x",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "ProyectosWebsite",
+            "homepage": "https://github.com/mercadopago-proyectoswebsite"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "mercadopago/dx-php": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ProyectosWebsite\\MercadoPago\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ProyectosWebsite\\MercadoPago\\Providers\\MercadoPagoServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
